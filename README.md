@@ -1,6 +1,6 @@
-I am a Senior Software Engineer at [NVIDIA](https://nvidia.com) working on NeMo Agent toolkit and supporting Morpheus (since 2024)
+I am a Senior Software Engineer at [NVIDIA](https://nvidia.com) working on [NeMo Flow](https://github.com/NVIDIA/NeMo-Flow) and [NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) (since 2024)
 
-Passionate about Programming Languages, Runtimes, Compilers, Optimization, Tuning, Portability
+I am passionate about Programming Languages, Runtimes, Compilers, Optimization, Tuning, Portability, API Design
 
 Preferred Languages: C++, Rust, Python
 
