@@ -1,4 +1,4 @@
-I am a Senior Software Engineer at [NVIDIA](https://nvidia.com) working on [NeMo Relay](https://github.com/NVIDIA/NeMo-Relay).
+I am an Engineering Manager at [NVIDIA](https://nvidia.com) working on [NeMo Relay](https://github.com/NVIDIA/NeMo-Relay).
 
 ---
 
@@ -16,7 +16,8 @@ _He/Him/His_
 
 ---
 
-- NVIDIA Corporation (2024-Present)
+- NVIDIA Corporation (2026-Present) _Engineering Manager_
+- NVIDIA Corporation (2024-2026) _Senior Software Engineer_
 - Voltron Data (2023-2024) _Staff Software Engineer_
 - [Next Silicon](https://nextsilicon.com) (2021-2023) _Principal HPC Applications Engineer_
 - [Millersville University](https://cs.millersville.edu) (2017-2021) _Assistant Professor of Computer Science_
